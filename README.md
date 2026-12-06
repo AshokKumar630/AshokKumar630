@@ -12,7 +12,6 @@ Specializing in **Core Java, Spring Boot, Microservices, RESTful APIs, WebSocket
 - **Databases & Tooling:** MySQL 8.0, Schema Design, Query Optimization, Git, GitHub, Maven, IntelliJ IDEA, VS Code
 
 ### Featured Repositories
-- **[trading-order-websocket-api](https://github.com/AshokKumar630/trading-order-websocket-api)** — Spring Boot REST API, SHA-256 checksum session authentication, JPA persistence, and real-time WebSocket order event streaming (`/ws/orders`).
 - **[employee-management](https://github.com/AshokKumar630/employee-management)** — Spring Boot 3 + Spring Data JPA + MySQL RESTful backend service with layered Controller/Service/Repository architecture and global exception handling.
 - **[get-papers](https://github.com/AshokKumar630/get-papers)** — Python CLI utility for querying PubMed APIs and classifying author affiliations.
 
